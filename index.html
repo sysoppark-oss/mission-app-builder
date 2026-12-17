@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<title>🌏 선교팀 앱 메이커 · 우리 팀만의 아웃리치 앱을 3분 만에</title>
+<meta name="description" content="서버비·회원가입 없이, 링크 하나로 팀원들과 공유하세요. 현지 회화·일정·지도·준비물을 담은 선교팀 전용 앱을 무료로 만들 수 있습니다. 제작·나눔 · 맑은물속교회" />
+<meta name="theme-color" content="#2f6b5e" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="선교팀 앱 메이커" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="🌏 선교팀 앱 메이커 · 우리 팀만의 아웃리치 앱을 3분 만에" />
+<meta property="og:description" content="서버비·회원가입 없이, 링크 하나로 팀원들과 공유하세요. 현지 회화·일정·지도·준비물까지 담긴 우리 팀 전용 앱. 무료 · 제작·나눔 맑은물속교회" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="🌏 선교팀 앱 메이커" />
+<meta name="twitter:description" content="서버비·회원가입 없이, 링크 하나로 팀원들과 공유하는 우리 팀 아웃리치 앱. 무료 · 맑은물속교회" />
+<meta property="og:image" content="https://sysoppark-oss.github.io/mission-app-builder/og-image.png" />
+<meta property="og:image:secure_url" content="https://sysoppark-oss.github.io/mission-app-builder/og-image.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="선교팀 앱 메이커 — 우리 팀만의 아웃리치 앱을 3분 만에" />
+<meta name="twitter:image" content="https://sysoppark-oss.github.io/mission-app-builder/og-image.png" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6b5e'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M15 32h34M32 15c7 9 7 25 0 34M32 15c-7 9-7 25 0 34' stroke='%23fff' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================= 빌더 모드 ============================= -->
+<main id="builder" class="builder">
+  <div class="wrap">
+
+    <header class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <span class="hero-badge">무료 · 서버비 없음 · 회원가입 없음</span>
+      <h1 class="hero-title">🌏 선교팀 앱 메이커</h1>
+      <p class="hero-sub">우리 팀만의 아웃리치 앱을 <b>3분</b> 만에</p>
+      <p class="hero-desc">서버비·회원가입 없이, 링크 하나로 팀원들과 공유하세요</p>
+      <div class="hero-actions">
+        <button class="btn primary" type="button" data-act="sample">✨ 샘플(후쿠오카) 채워보기</button>
+        <button class="btn ghost" type="button" data-act="go-share">🔗 링크 만들기로 가기</button>
+      </div>
+      <ul class="hero-points">
+        <li><span>🗣️</span>현지 회화 · 발음 듣기 · 큰 글씨 대화판</li>
+        <li><span>📅</span>일정표 · 구글 지도 · 현지 응급번호</li>
+        <li><span>🧳</span>준비물 체크 · 에티켓</li>
+      </ul>
+    </header>
+
+    <!-- ① 팀 기본정보 -->
+    <section class="card" id="sec1">
+      <div class="step"><span class="num">1</span><h2>팀 기본정보 &amp; 선교지 나라</h2></div>
+
+      <label class="field">
+        <span class="lbl">교회명</span>
+        <input class="in" type="text" data-meta="church" placeholder="예) 맑은물속교회" autocomplete="off" />
+      </label>
+      <label class="field">
+        <span class="lbl">팀명</span>
+        <input class="in" type="text" data-meta="team" placeholder="예) 후쿠오카 선교팀" autocomplete="off" />
+      </label>
+      <div class="row2">
+        <label class="field">
+          <span class="lbl">시작일</span>
+          <input class="in" type="date" data-meta="start" />
+        </label>
+        <label class="field">
+          <span class="lbl">종료일</span>
+          <input class="in" type="date" data-meta="end" />
+        </label>
+      </div>
+      <label class="field">
+        <span class="lbl">선교지 나라</span>
+        <select class="in" id="countrySel" data-meta="country">
+          <option value="jp">🇯🇵 일본</option>
+          <option value="th">🇹🇭 태국</option>
+          <option value="vn">🇻🇳 베트남</option>
+          <option value="ph">🇵🇭 필리핀(영어)</option>
+          <option value="tw">🇹🇼 대만(중국어)</option>
+          <option value="us">🇺🇸 영어권</option>
+          <option value="custom">✏️ 직접 입력</option>
+        </select>
+      </label>
+      <p class="note" id="countryNote">나라를 고르면 그 나라의 <b>기본 회화·응급번호·준비물·에티켓</b>이 자동으로 채워져요. 모두 자유롭게 고칠 수 있습니다.</p>
+      <div class="inline-actions">
+        <button class="btn soft sm" type="button" data-act="fill-preset">🔄 이 나라 기본 자료 다시 채우기</button>
+        <button class="btn soft sm" type="button" data-act="reset-all">🧹 처음부터 다시</button>
+      </div>
+
+      <div id="customBox" class="custom-box" hidden>
+        <label class="field">
+          <span class="lbl">나라 / 지역 이름</span>
+          <input class="in" type="text" data-meta="countryName" placeholder="예) 몽골, 스페인" />
+        </label>
+        <label class="field">
+          <span class="lbl">발음으로 읽을 언어 (🔊 듣기)</span>
+          <select class="in" data-meta="lang">
+            <option value="">자동 (기기 기본)</option>
+            <option value="ja-JP">日本語 · 일본어</option>
+            <option value="th-TH">ไทย · 태국어</option>
+            <option value="vi-VN">Tiếng Việt · 베트남어</option>
+            <option value="zh-TW">中文 · 중국어</option>
+            <option value="en-US">English · 영어</option>
+            <option value="es-ES">Español · 스페인어</option>
+            <option value="fr-FR">Français · 프랑스어</option>
+            <option value="id-ID">Bahasa Indonesia</option>
+            <option value="mn-MN">Монгол · 몽골어</option>
+            <option value="ko-KR">한국어</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="sub-head">
+        <h3>🗣️ 현지 회화</h3>
+        <span class="sub-note">원어 · 한국어 발음 · 뜻</span>
+      </div>
+      <div id="phraseRows" class="stack"></div>
+      <button class="btn soft sm add-row" type="button" data-act="add-phrase">+ 회화 추가</button>
+
+      <div class="sub-head">
+        <h3>☎️ 현지 응급번호</h3>
+        <span class="sub-note">팀 앱 '일정·지도' 탭에 그대로 나옵니다</span>
+      </div>
+      <div id="emgRows" class="stack"></div>
+      <button class="btn soft sm add-row" type="button" data-act="add-emg">+ 응급번호 추가</button>
+    </section>
+
+    <!-- ② 일정표 -->
+    <section class="card" id="sec2">
+      <div class="step"><span class="num">2</span><h2>일정표</h2></div>
+      <p class="note">한 줄에 <code>12:30 교회 집합</code>처럼 쓰면 시간과 내용이 나뉘어 들어갑니다.</p>
+      <div id="dayRows" class="stack"></div>
+      <button class="btn soft" type="button" data-act="add-day">+ 일차 추가</button>
+      <p class="note sm">일차 칸에 날짜를 넣으면, 팀 앱이 선교 기간 중 <b>오늘 날짜의 일차를 자동으로</b> 열어 줍니다.</p>
+    </section>
+
+    <!-- ③ 장소 -->
+    <section class="card" id="sec3">
+      <div class="step"><span class="num">3</span><h2>주요 장소 (구글 지도)</h2></div>
+      <p class="note">장소명과 주소(또는 검색어)를 넣으면 팀 앱에서 <b>📍 구글 지도</b>로 바로 열립니다.</p>
+      <div id="placeRows" class="stack"></div>
+      <button class="btn soft" type="button" data-act="add-place">+ 장소 추가</button>
+    </section>
+
+    <!-- ④ 준비물 & 에티켓 -->
+    <section class="card" id="sec4">
+      <div class="step"><span class="num">4</span><h2>준비물 &amp; 에티켓</h2></div>
+      <div class="sub-head"><h3>🧳 준비물 체크리스트</h3></div>
+      <div id="prepRows" class="stack"></div>
+      <button class="btn soft sm add-row" type="button" data-act="add-prep">+ 준비물 추가</button>
+
+      <div class="sub-head"><h3>🤝 에티켓 &amp; 주의사항</h3></div>
+      <div id="guideRows" class="stack"></div>
+      <button class="btn soft sm add-row" type="button" data-act="add-guide">+ 항목 추가</button>
+    </section>
+
+    <!-- ⑤ 만들기 & 공유 -->
+    <section class="card card-share" id="sec5">
+      <div class="step"><span class="num">5</span><h2>만들기 &amp; 공유</h2></div>
+
+      <button class="btn primary big" type="button" data-act="share">🔗 팀 공유 링크 만들기</button>
+
+      <div id="linkBox" class="link-box" hidden>
+        <div class="link-head">
+          <span class="lbl">팀 공유 링크</span>
+          <span class="link-len" id="linkLen"></span>
+        </div>
+        <textarea id="linkOut" class="in link-out" rows="3" readonly></textarea>
+        <div class="inline-actions">
+          <button class="btn soft sm" type="button" data-act="copy-link">📋 링크 복사</button>
+          <button class="btn soft sm" type="button" data-act="copy-kakao">💬 카톡 안내문 복사</button>
+          <button class="btn soft sm" type="button" data-act="preview">👀 팀 앱 미리보기</button>
+        </div>
+        <p class="note sm">링크 안에 팀 정보가 압축되어 들어 있어요. 서버에 아무것도 저장되지 않습니다.<br/>카톡에 붙여 넣을 때는 <b>📋 링크 복사</b>를 써 주세요. 링크가 길어 손으로 옮기면 잘릴 수 있어요.</p>
+      </div>
+
+      <div class="box-sep"></div>
+
+      <div class="save-grid">
+        <button class="btn soft" type="button" data-act="save-html">💾 단독 HTML로 저장</button>
+        <button class="btn soft" type="button" data-act="save-json">⬇️ JSON 내보내기</button>
+        <button class="btn soft" type="button" data-act="load-json">⬆️ JSON 불러오기</button>
+        <button class="btn soft" type="button" data-act="preview">👀 미리보기</button>
+      </div>
+      <input type="file" id="jsonFile" accept=".json,application/json" hidden />
+
+      <p class="note sm">단독 HTML은 파일 하나로 열리고, 교회 홈페이지에 올리거나 카톡 파일로 보내도 됩니다.</p>
+    </section>
+
+    <footer class="builder-foot">
+      <p class="credit">제작·나눔 · <b>맑은물속교회</b></p>
+      <p class="tiny">이 도구로 만든 앱은 만드신 팀의 것입니다. 마음껏 고치고 나누세요.</p>
+    </footer>
+
+  </div>
+</main>
+
+<!-- ============================= 팀 앱 뷰어 ============================= -->
+<main id="viewer" class="viewer" hidden>
+  <div class="wrap">
+
+    <header class="team-hero">
+      <div class="team-top">
+        <span class="team-church" id="vChurch"></span>
+        <span class="team-badge" id="vBadge" hidden></span>
+      </div>
+      <h1 class="team-name" id="vTeam"></h1>
+      <p class="team-line" id="vPeriod"></p>
+      <p class="team-flag" id="vCountry"></p>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="팀 앱 메뉴">
+      <button class="tab active" type="button" role="tab" data-tab="phrases" aria-selected="true">🗣️ 현지 회화</button>
+      <button class="tab" type="button" role="tab" data-tab="plan" aria-selected="false">📅 일정·지도</button>
+      <button class="tab" type="button" role="tab" data-tab="prep" aria-selected="false">🧳 준비·에티켓</button>
+    </nav>
+
+    <!-- 현지 회화 -->
+    <section class="view" id="view-phrases">
+      <div class="view-head">
+        <h2>현지 회화</h2>
+        <span class="count" id="phraseCount"></span>
+      </div>
+      <p class="hint">카드를 누르면 🔊 발음이 나와요 · <b>🎴 보여주기</b>는 큰 글씨 대화판</p>
+      <div id="phraseList" class="stack"></div>
+    </section>
+
+    <!-- 일정·지도 -->
+    <section class="view" id="view-plan" hidden>
+      <div class="view-head">
+        <h2>일정 · 지도</h2>
+        <span class="count" id="dayCount"></span>
+      </div>
+      <div class="day-pills-wrap">
+        <div class="day-pills" id="dayPills"></div>
+        <span class="pills-hint" id="pillsHint" hidden>→ 옆으로 넘겨 보세요</span>
+      </div>
+      <div id="dayBody"></div>
+
+      <div class="view-head sub"><h2>📍 주요 장소</h2></div>
+      <div id="placeList" class="stack"></div>
+
+      <div class="view-head sub"><h2>☎️ 현지 응급번호</h2></div>
+      <div id="emgList" class="stack"></div>
+      <p class="hint sm">전화번호를 누르면 바로 걸 수 있어요.</p>
+    </section>
+
+    <!-- 준비·에티켓 -->
+    <section class="view" id="view-prep" hidden>
+      <div class="view-head">
+        <h2>준비물</h2>
+        <span class="count" id="prepCount"></span>
+      </div>
+      <p class="hint">체크한 것은 이 기기에만 저장돼요. 새로고침해도 그대로 남습니다.</p>
+      <div id="prepList" class="stack"></div>
+
+      <div class="view-head sub"><h2>🤝 에티켓 &amp; 주의사항</h2></div>
+      <div id="guideList" class="stack"></div>
+    </section>
+
+    <footer class="viewer-foot">
+      <a class="to-builder" id="toBuilder" href="#">✨ 나도 우리 팀 앱 만들기</a>
+      <p class="tiny">제작·나눔 · <b>맑은물속교회</b></p>
+    </footer>
+
+  </div>
+
+  <!-- 큰 글씨 대화판 -->
+  <div class="board" id="board" hidden>
+    <div class="board-inner">
+      <div class="board-top">
+        <span class="board-count" id="boardCount"></span>
+        <button class="board-close" type="button" data-ba="close" aria-label="닫기">✕</button>
+      </div>
+      <div class="board-body" data-ba="next">
+        <div class="board-native" id="boardNative"></div>
+        <div class="board-pron" id="boardPron"></div>
+        <div class="board-ko" id="boardKo"></div>
+      </div>
+      <div class="board-actions">
+        <button type="button" data-ba="prev">‹ 이전</button>
+        <button type="button" data-ba="say">🔊 다시 듣기</button>
+        <button type="button" data-ba="next">다음 ›</button>
+      </div>
+      <p class="board-tip">화면을 그대로 보여 주세요</p>
+    </div>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <p class="modal-title" id="modalTitle"></p>
+    <div class="modal-actions">
+      <button class="btn ghost sm" type="button" id="modalCancel">취소</button>
+      <button class="btn primary sm" type="button" id="modalOk">확인</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
